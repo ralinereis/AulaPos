@@ -1,0 +1,14 @@
+{
+  "name": "clinica-psicologia",
+  "version": "1.0.0",
+  "description": "Sistema web de gestão para clínica de psicologia (Node.js + Express, armazenamento em arquivos TXT)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/integration.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": { "express": "^4.21.2" }
+}
